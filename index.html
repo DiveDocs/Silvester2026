@@ -32,7 +32,7 @@
     }
     h1 span { color: #efc88b; font-style: italic }
     .firework { position: absolute; width: 17%; top: 0; left: 0; color: #efc88b }
-    .right { left: auto; right: 0; top: 32%; transform: rotate(12deg) }
+    .right { left: auto; right: 0; transform: rotate(12deg) }
     .groups { display: grid; gap: 1.25rem }
     section {
       display: grid;
@@ -65,7 +65,31 @@
       transform: rotate(-5deg);
     }
     .photos img + img { transform: translateY(8%) rotate(5deg) }
+    header .photos { margin-top: 1rem }
+    header .glueck {
+      display: grid;
+      place-items: center;
+      width: 27%;
+      max-width: 104px;
+      aspect-ratio: 3 / 4;
+      position: relative;
+    }
+    header .photos .glueck img {
+      position: absolute;
+      width: 133.333%;
+      transform: rotate(95deg);
+    }
     @media (min-width: 851px) {
+      header .photos {
+        position: absolute;
+        inset: 12.5rem 0 auto;
+        justify-content: space-between;
+        margin: 0;
+      }
+      header .photos img { width: 18% }
+      header .glueck { width: 10.5%; margin-right: 3.75% }
+      header .hinweis { max-width: 55% }
+      .firework { width: 15% }
       section:nth-child(2) { grid-template-columns: 44% 1fr }
       section:nth-child(2) .photos { grid-area: 1 / 1 }
       section:nth-child(n+2) .photos { flex-direction: column; gap: 1rem }
@@ -106,6 +130,12 @@
       <p class="motto">The Last Dance</p>
       <p>um <time datetime="19:00">19 Uhr</time></p>
       <p class="hinweis">Diese Webseite wird ständig aktualisiert. Hier findet ihr jederzeit die letzten Details.</p>
+      <div class="photos">
+        <img src="fotos/gipfel.jpg" alt="Gruppe am Gipfelkreuz im Schnee" width="640" height="480">
+        <div class="glueck">
+          <img src="fotos/glueck.jpg" alt="Zwei gebackene Glücksschweinchen mit Marienkäfern" width="640" height="480">
+        </div>
+      </div>
     </header>
     <div class="groups">
       <section>
