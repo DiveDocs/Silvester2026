@@ -66,7 +66,7 @@
     }
     .photos img + img { transform: translateY(8%) rotate(5deg) }
     header .photos { margin-top: 1rem }
-    header .glueck {
+    .glueck {
       display: grid;
       place-items: center;
       width: 27%;
@@ -74,7 +74,7 @@
       aspect-ratio: 3 / 4;
       position: relative;
     }
-    header .photos .glueck img {
+    .photos .glueck img {
       position: absolute;
       width: 133.333%;
       transform: rotate(95deg);
@@ -87,7 +87,6 @@
         margin: 0;
       }
       header .photos img { width: 18% }
-      header .glueck { width: 10.5%; margin-right: 3.75% }
       header .hinweis { max-width: 55% }
       .firework { width: 15% }
       section:nth-child(2) { grid-template-columns: 44% 1fr }
@@ -132,9 +131,7 @@
       <p class="hinweis">Diese Webseite wird ständig aktualisiert. Hier findet ihr jederzeit die letzten Details.</p>
       <div class="photos">
         <img src="fotos/gipfel.jpg" alt="Gruppe am Gipfelkreuz im Schnee" width="640" height="480">
-        <div class="glueck">
-          <img src="fotos/glueck.jpg" alt="Zwei gebackene Glücksschweinchen mit Marienkäfern" width="640" height="480">
-        </div>
+        <img src="fotos/11.jpg" alt="Zwei Gäste mit Weihnachtsmützen im Schnee" width="480" height="360">
       </div>
     </header>
     <div class="groups">
@@ -148,7 +145,9 @@
         </div>
         <div class="photos">
           <img src="fotos/17.jpg" alt="Gäste am Buffet in der Küche" width="480" height="321">
-          <img src="fotos/11.jpg" alt="Zwei Gäste mit Weihnachtsmützen im Schnee" width="480" height="360">
+          <div class="glueck">
+            <img src="fotos/glueck.jpg" alt="Zwei gebackene Glücksschweinchen mit Marienkäfern" width="640" height="480">
+          </div>
         </div>
       </section>
       <section>
