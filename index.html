@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Silvester 2026</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(ellipse at top, #203751, #0b1425 75%);
+      color: #fff6e5;
+      font: 1.05rem/1.6 system-ui, sans-serif;
+    }
+    main { width: min(1080px, 90%); margin: auto; padding: 8vh 0 }
+    header { text-align: center; position: relative; padding: 3rem 0 5rem }
+    header > time, .number {
+      color: #efc88b;
+      font-size: .82rem;
+      font-weight: 600;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    h1, h2 { font-family: Georgia, serif; font-weight: normal; line-height: 1.1 }
+    h1 { font-size: clamp(2.7rem, 8vw, 6.8rem); margin: .25em 0; letter-spacing: -.045em }
+    header .motto {
+      margin: 0 0 .45em;
+      color: #efc88b;
+      font: italic clamp(2rem, 5vw, 4rem)/1.15 Georgia, serif;
+    }
+    h1 span { color: #efc88b; font-style: italic }
+    .firework { position: absolute; width: 17%; top: 0; left: 0; color: #efc88b }
+    .right { left: auto; right: 0; top: 32%; transform: rotate(12deg) }
+    .groups { display: grid; gap: 1.25rem }
+    section {
+      padding: 2rem;
+      border: 1px solid #efc88b55;
+      border-radius: 1rem;
+      background: #ffffff06;
+    }
+    h2 { font-size: 1.85rem; margin: 1rem 0 }
+    ul, ol { padding-left: 1.5rem }
+    ol li + li { margin-top: .6rem }
+    li::marker { color: #efc88b }
+    p, ul, ol { margin: 0; color: #c4cfdf }
+    @media (max-width: 850px) {
+      main { max-width: 600px; padding: 2rem 0 }
+      header { padding: 2rem 0 }
+      section { padding: 1.35rem }
+      .right { top: 0 }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <svg class="firework" viewBox="-60 -60 120 120" aria-hidden="true">
+        <g id="burst" fill="none" stroke="currentColor" stroke-linecap="round">
+          <g id="rays">
+            <path d="M0 -10V-42 M0 -49V-51 M6 -15L12 -29"/>
+            <circle cx="17" cy="-41" r="1"/>
+          </g>
+          <use href="#rays" transform="rotate(45)"/>
+          <use href="#rays" transform="rotate(90)"/>
+          <use href="#rays" transform="rotate(135)"/>
+          <use href="#rays" transform="rotate(180)"/>
+          <use href="#rays" transform="rotate(225)"/>
+          <use href="#rays" transform="rotate(270)"/>
+          <use href="#rays" transform="rotate(315)"/>
+        </g>
+      </svg>
+      <svg class="firework right" viewBox="-60 -60 120 120" aria-hidden="true">
+        <use href="#burst"/>
+      </svg>
+      <time datetime="2026-12-31">31. Dezember 2026</time>
+      <h1>Silvester <span>2026</span></h1>
+      <p class="motto">The Last Dance</p>
+      <p>um <time datetime="19:00">19 Uhr</time></p>
+    </header>
+    <div class="groups">
+      <section>
+        <span class="number" aria-hidden="true">01</span>
+        <h2>Mitzubringen sind</h2>
+        <ul>
+          <li>Drei Musiktitel, die euch in eurem Leben bewegt haben. Gerne auch tanzbar. Spotify und Hitster stehen zur Verfügung.</li>
+        </ul>
+      </section>
+      <section>
+        <span class="number" aria-hidden="true">02</span>
+        <h2>Gästeliste</h2>
+        <ul>
+          <li>Ilona und Elof</li>
+          <li>Andi und Konni</li>
+          <li>Astrid und Olli</li>
+          <li>Beate und Stéphane</li>
+          <li>Dagmar</li>
+          <li>Elli und Andreas</li>
+          <li>Eva</li>
+          <li>Janette und Matthias</li>
+          <li>Sophie und Jörg</li>
+          <li>Stefanie und Jan</li>
+        </ul>
+      </section>
+      <section>
+        <span class="number" aria-hidden="true">03</span>
+        <h2>Menüfolge</h2>
+        <ol>
+          <li><strong>Kürbissuppe</strong> – Familie Leclair</li>
+          <li><strong>Frische Salate</strong> – Eva, Stefanie und Jan</li>
+          <li><strong>Raclette</strong> – Familie Frank und Familie Lemke</li>
+          <li><strong>Nachtische</strong> – Familie Schranner, Familie Straube, Familie Pfannes-Huber</li>
+        </ol>
+        <h3>Getränke</h3>
+        <ul>
+          <li><strong>Bier</strong> – Familie Kray/Verbeem</li>
+          <li><strong>Wein</strong> – Familie Leclair und Familie Frank</li>
+          <li><strong>Sekt</strong> – Familie Straube und Familie Frank</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
