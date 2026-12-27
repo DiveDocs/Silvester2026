@@ -35,6 +35,10 @@
     .right { left: auto; right: 0; top: 32%; transform: rotate(12deg) }
     .groups { display: grid; gap: 1.25rem }
     section {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 36%;
+      align-items: center;
+      gap: 2rem;
       padding: 2rem;
       border: 1px solid #efc88b55;
       border-radius: 1rem;
@@ -45,10 +49,33 @@
     ol li + li { margin-top: .6rem }
     li::marker { color: #efc88b }
     p, ul, ol { margin: 0; color: #c4cfdf }
+    .photos {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5%;
+      padding: .65rem 0;
+    }
+    .photos img {
+      width: 47%;
+      max-width: 180px;
+      height: auto;
+      border: 5px solid #fff6e5;
+      box-shadow: 0 6px 16px #0005;
+      transform: rotate(-5deg);
+    }
+    .photos img + img { transform: translateY(8%) rotate(5deg) }
+    @media (min-width: 851px) {
+      section:nth-child(2) { grid-template-columns: 44% 1fr }
+      section:nth-child(2) .photos { grid-area: 1 / 1 }
+      section:nth-child(n+2) .photos { flex-direction: column; gap: 1rem }
+      section:nth-child(n+2) img { width: 70%; margin-right: 20% }
+      section:nth-child(n+2) img + img { margin: 0 0 0 20%; transform: rotate(5deg) }
+    }
     @media (max-width: 850px) {
       main { max-width: 600px; padding: 2rem 0 }
       header { padding: 2rem 0 }
-      section { padding: 1.35rem }
+      section { padding: 1.35rem; grid-template-columns: 1fr; gap: 1rem }
       .right { top: 0 }
     }
   </style>
@@ -82,43 +109,61 @@
     </header>
     <div class="groups">
       <section>
-        <span class="number" aria-hidden="true">01</span>
-        <h2>Mitzubringen sind</h2>
-        <ul>
-          <li>Drei Musiktitel, die euch in eurem Leben bewegt haben. Gerne auch tanzbar. Spotify und Hitster stehen zur Verfügung.</li>
-        </ul>
+        <div>
+          <span class="number" aria-hidden="true">01</span>
+          <h2>Mitzubringen sind</h2>
+          <ul>
+            <li>Drei Musiktitel, die euch in eurem Leben bewegt haben. Gerne auch tanzbar. Spotify und Hitster stehen zur Verfügung.</li>
+          </ul>
+        </div>
+        <div class="photos">
+          <img src="fotos/17.jpg" alt="Gäste am Buffet in der Küche" width="480" height="321">
+          <img src="fotos/11.jpg" alt="Zwei Gäste mit Weihnachtsmützen im Schnee" width="480" height="360">
+        </div>
       </section>
       <section>
-        <span class="number" aria-hidden="true">02</span>
-        <h2>Gästeliste</h2>
-        <ul>
-          <li>Ilona und Elof</li>
-          <li>Andi und Konni</li>
-          <li>Astrid und Olli</li>
-          <li>Beate und Stéphane</li>
-          <li>Dagmar</li>
-          <li>Elli und Andreas</li>
-          <li>Eva</li>
-          <li>Janette und Matthias</li>
-          <li>Sophie und Jörg</li>
-          <li>Stefanie und Jan</li>
-        </ul>
+        <div>
+          <span class="number" aria-hidden="true">02</span>
+          <h2>Gästeliste</h2>
+          <ul>
+            <li>Ilona und Elof</li>
+            <li>Andi und Konni</li>
+            <li>Astrid und Olli</li>
+            <li>Beate und Stéphane</li>
+            <li>Dagmar</li>
+            <li>Elli und Andreas</li>
+            <li>Eva</li>
+            <li>Janette und Matthias</li>
+            <li>Sophie und Jörg</li>
+            <li>Stefanie und Jan</li>
+          </ul>
+        </div>
+        <div class="photos">
+          <img src="fotos/12.jpg" alt="Zwei Gäste am festlich gedeckten Tisch" width="480" height="360">
+          <img src="fotos/24.jpg" alt="Zwei Gäste bei Kerzenschein" width="480" height="321">
+        </div>
       </section>
       <section>
-        <span class="number" aria-hidden="true">03</span>
-        <h2>Menüfolge</h2>
-        <ol>
-          <li><strong>Kürbissuppe</strong> – Familie Leclair</li>
-          <li><strong>Frische Salate</strong> – Eva, Stefanie und Jan</li>
-          <li><strong>Raclette</strong> – Familie Frank und Familie Lemke</li>
-          <li><strong>Nachtische</strong> – Familie Schranner, Familie Straube, Familie Pfannes-Huber</li>
-        </ol>
-        <h3>Getränke</h3>
-        <ul>
-          <li><strong>Bier</strong> – Familie Kray/Verbeem</li>
-          <li><strong>Wein</strong> – Familie Leclair und Familie Frank</li>
-          <li><strong>Sekt</strong> – Familie Straube und Familie Frank</li>
-        </ul>
+        <div>
+          <span class="number" aria-hidden="true">03</span>
+          <h2>Menüfolge</h2>
+          <ol>
+            <li><strong>Kürbissuppe</strong> – Familie Leclair</li>
+            <li><strong>Frische Salate</strong> – Eva, Stefanie und Jan</li>
+            <li><strong>Raclette</strong> – Familie Frank und Familie Lemke</li>
+            <li><strong>Nachtische</strong> – Familie Schranner, Familie Straube, Familie Pfannes-Huber</li>
+          </ol>
+          <h3>Getränke</h3>
+          <ul>
+            <li><strong>Bier</strong> – Familie Kray/Verbeem</li>
+            <li><strong>Wein</strong> – Familie Leclair und Familie Frank</li>
+            <li><strong>Sekt</strong> – Familie Straube und Familie Frank</li>
+          </ul>
+        </div>
+        <div class="photos">
+          <img src="fotos/16.jpg" alt="Eine Gastgeberin serviert eine bunte Platte" width="480" height="321">
+          <img src="fotos/19.jpg" alt="Eine Frau neben Gläsern mit roten Getränken" width="480" height="321">
+        </div>
       </section>
     </div>
   </main>
